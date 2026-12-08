@@ -1,5 +1,9 @@
 # Nestarium Project Handoff
 
+## Owner decision: entire project/app on hiatus — December 8
+
+Development and release work are paused until Tony explicitly resumes them. Public Home and Support now reflect hiatus and have no launch-email prompts; studio card/signup prompt also updated. Current public Worker d78904ec, source feadc1a. Support/legal remain available; protected game/native/services unchanged. [Verified website follow-through and rollback](docs/PUBLIC_WORDMARK_2026-12-08.md#owner-confirmed-full-project-hiatus).
+
 ## December 8 public publisher wordmark
 
 The existing public homepage publisher link now uses the approved Daygull signature. Source4273608; Worker5dddec83. The exact public baseline was preserved, excluding five unrelated unpublished main files. Direct Chrome desktop/390px receiving and full public asset readback passed. Protected game/native/services are unchanged. [Exact publication, rollback and remaining source drift](docs/PUBLIC_WORDMARK_2026-12-08.md).

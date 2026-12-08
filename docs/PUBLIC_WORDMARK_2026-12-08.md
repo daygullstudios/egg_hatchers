@@ -11,3 +11,13 @@ Artifact: `build/nestarium-wordmark-20261208`. Local sanitized configuration/pac
 Live Worker `nestarium-public-site`: `5dddec83-25b0-43f4-9925-9986c9443afc`, apex playnestarium.com only. Rollback retained: `d62054c3-09e5-46b7-8fa4-2c4dbbd0a8d4` via Wrangler4.129.0 rollback from cloudflare/public-site. Not executed. Direct Chrome local/live desktop and390px footer visuals passed: original product art, legible signature, wrapping links, no overlap. No signup or email submitted.
 
 Next: no further branding deployment needed here. Future public-site releases must deliberately reconcile the five undelivered main files rather than accidentally bundling them.
+
+## Owner-confirmed full-project hiatus
+
+Tony explicitly confirmed December8: the entire Nestarium project/app is on hiatus; update all websites accordingly. Do not resume application development or a release program without new owner direction. Support and policy information remain available.
+
+Source `feadc1a` changes homepage title, search/social descriptions, prominent status and copy to hiatus/no launch schedule; launch email actions are removed from Home and Support. Concept artwork remains identified as the planned world. Nine existing website tests/release gate and scoped dry run passed; local/live desktop and390px were directly inspected.
+
+Current Worker `d78904ec-16de-4f0a-b267-78bf2c642aec`; immediate rollback `5dddec83-25b0-43f4-9925-9986c9443afc`. Artifact `build/nestarium-hiatus-20261208` differs from the verified branding artifact only in index.html and support.html. All19 served bodies match the final package, and new launch prompts are absent. Main's five earlier unrelated unpublished body differences remain excluded. Supporting local receipts: `website-nestarium-hiatus-package.json`, `website-nestarium-hiatus-live.json`, `website-hiatus-live.json` in the shared dated brand outputs folder above.
+
+Studio website card was updated in the same authorized follow-through. Railcade and G&A writers verified no Nestarium promotions in their public sources/live pages. No protected app, native, service, user data or signup-record mutation.
