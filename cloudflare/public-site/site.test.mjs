@@ -35,12 +35,12 @@ test('pages are accessible, titled, and ready for the public information site', 
   }
 });
 
-test('homepage is indexable, preview-rich, and offers one-time launch notice mail', () => {
+test('homepage states project hiatus and offers support without launch requests', () => {
   const home = html.get('index.html');
   assert.match(home, /index,follow,max-image-preview:large/);
-  assert.match(home, /Coming to iOS, Android, and web/);
-  assert.match(home, /Get one launch notice/);
-  assert.match(home, /mailto:launch@playnestarium\.com/);
+  assert.match(home, /Development of the Nestarium project and app is paused/);
+  assert.match(home, /no release date or launch schedule/);
+  assert.doesNotMatch(home, /mailto:launch@playnestarium\.com|Notify me|Get one launch notice/);
   assert.match(home, /chicken\.png|cloud-bunny\.png/);
   assert.match(home, /og:image/);
   assert.doesNotMatch(home, /public downloads are not available|Review preview/);
