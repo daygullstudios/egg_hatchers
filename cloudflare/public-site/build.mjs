@@ -6,7 +6,7 @@ export const root = dirname(fileURLToPath(import.meta.url));
 export const output = resolve(root, '../../build/nestarium-public-site');
 export const pages = ['index.html', 'support.html', 'privacy.html', 'terms.html', 'delete-account.html', '404.html'];
 export const sources = new Map([
-  ...[...pages, 'site.css', '_headers', 'robots.txt', 'sitemap.xml'].map(name => [name, join(root, 'src', name)]),
+  ...[...pages, 'site.css', 'daygull-logo-horizontal-dark.svg', '_headers', 'robots.txt', 'sitemap.xml'].map(name => [name, join(root, 'src', name)]),
   ['brand.png', resolve(root, '../../assets/branding/nestarium_source.png')],
   ['favicon.png', resolve(root, '../../web/favicon.png')],
   ['chicken.png', resolve(root, '../../assets/images/animals/chicken.png')],
