@@ -13,6 +13,7 @@ export async function verifyRelease() {
       JSON.stringify(config.routes) !== JSON.stringify([{ pattern: 'playnestarium.com', custom_domain: true }])) {
     throw new Error('Publication requires only the reviewed public apex route; no playtest routes or preview aliases.');
   }
+  if (config.main !== 'retired.mjs' || config.assets) throw new Error('Public site is retired: only the redirect Worker may be published.');
   for (const page of pages) {
     if (/data-review-draft|AUDIENCE_REVIEW_REQUIRED/.test(await readFile(join(root, 'src', page), 'utf8'))) {
       throw new Error(`Publication blocked by unapproved draft: ${page}`);

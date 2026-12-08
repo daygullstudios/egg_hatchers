@@ -4,16 +4,24 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { build, root, output, pages, sources } from './build.mjs';
 import { verifyRelease } from './verify-release.mjs';
+import retired from './retired.mjs';
 
 await build();
 const html = new Map(await Promise.all(pages.map(async page => [page, await readFile(join(output, page), 'utf8')])));
 const config = JSON.parse(await readFile(join(root, 'wrangler.jsonc'), 'utf8'));
 
-test('public output is the exact allowlist and contains no game bundle', async () => {
+test('archived output stays private and retired routes expose no product content', async () => {
   assert.deepEqual((await readdir(output)).sort(), [...sources.keys()].sort());
   for (const name of sources.keys()) assert.doesNotMatch(name, /\.js$|\.wasm$|\.json$|\.map$|service.worker|flutter/i);
-  assert.equal(config.assets.directory, '../../build/nestarium-public-site');
-  assert.equal(config.assets.not_found_handling, '404-page');
+  assert.equal(config.assets, undefined);
+  assert.equal(config.main, 'retired.mjs');
+  for (const path of ['/', '/support', '/privacy', '/brand.png', '/sitemap.xml', '/main.dart.js']) {
+    const response = retired.fetch(new Request('https://playnestarium.com' + path));
+    assert.equal(response.status, 302);
+    assert.equal(response.headers.get('Location'), 'https://daygullstudios.com/');
+    assert.match(response.headers.get('X-Robots-Tag'), /noindex/);
+    assert.equal(await response.text(), '');
+  }
 });
 
 test('marketing artwork is copied byte-for-byte from owned game assets', async () => {

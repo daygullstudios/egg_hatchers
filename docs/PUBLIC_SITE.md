@@ -1,3 +1,7 @@
+## December 8 owner correction: no public presence
+
+Tony clarified that Nestarium retirement/hiatus means hidden publicly as if nonexistent, with no reserved studio website space. The public apex now uses only `cloudflare/public-site/retired.mjs`, a bodyless 302 to Daygull Studios with noindex and no-store headers. No static asset binding is deployed, so historical pages, sitemap and artwork are not served. Former information-site sources stay privately archived here; rebuilding them does not publish them. Normal deploy is guarded to the redirect-only configuration. Private playtest, application, native builds, services, records and mail routing stay unchanged. No project resumption without new owner direction. See docs/PUBLIC_WORDMARK_2026-12-08.md for publication evidence.
+
 # Nestarium public information site
 
 ## September 7, 2026 public launch checkpoint
