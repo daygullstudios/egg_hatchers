@@ -1,5 +1,9 @@
 # Nestarium Project Handoff
 
+## December 8 public publisher wordmark
+
+The existing public homepage publisher link now uses the approved Daygull signature. Source4273608; Worker5dddec83. The exact public baseline was preserved, excluding five unrelated unpublished main files. Direct Chrome desktop/390px receiving and full public asset readback passed. Protected game/native/services are unchanged. [Exact publication, rollback and remaining source drift](docs/PUBLIC_WORDMARK_2026-12-08.md).
+
 ## Halloween random fusion (2026-10-24)
 
 User approved an event-only four-input random fusion machine for October 24
